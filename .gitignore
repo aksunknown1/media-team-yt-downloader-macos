@@ -1,0 +1,30 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated executables and build artifacts
+build/
+dist/
+ffmpeg/
+
+# Downloaded media and partial downloads
+videos/
+playlist/
+*.part
+*.ytdl
+
+# Local credentials and configuration
+.env
+.env.*
+cookies*.txt
+*cookies*.txt
+*.log
+
+# Editor / OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

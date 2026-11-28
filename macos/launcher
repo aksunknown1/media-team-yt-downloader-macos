@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+resources="$(dirname "$0")/../Resources"
+exec "$resources/Start.command" --finder
